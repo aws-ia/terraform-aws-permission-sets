@@ -1,15 +1,21 @@
-download-external-modules: False
+# Default Checkov configuration for ABP v2 Terraform modules
+# Modules can override by placing a custom .config/.checkov.yml in their repo
+
+download-external-modules: false
 evaluate-variables: true
 directory:
-- ./
+  - ./
 framework:
-- terraform
+  - terraform
 skip-check:
-- CKV2_GCP*
-- CKV_AZURE*
-- CKV2_AZURE*
-- CKV_TF_1 # default to Terraform registry instead of Git
+  - CKV2_GCP*    # Skip non-AWS: Google Cloud checks
+  - CKV_GCP*     # Skip non-AWS: Google Cloud checks
+  - CKV_AZURE*   # Skip non-AWS: Azure checks
+  - CKV2_AZURE*  # Skip non-AWS: Azure checks
+  - CKV_ALI*     # Skip non-AWS: Alibaba Cloud checks
+  - CKV_OCI*     # Skip non-AWS: Oracle Cloud checks
+  - CKV_TF_1     # Default to Terraform registry instead of Git
 summary-position: bottom
-output: 'cli'
-compact: True
-quiet: True
+output: cli
+compact: true
+quiet: true

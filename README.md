@@ -215,15 +215,15 @@ Please see our [developer documentation](https://github.com/aws-ia/terraform-aws
 ## Requirements
 
 | Name | Version |
-|------|---------|
-| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >=1.6 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >=5.0 |
+| ---- | ------- |
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.7.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.0.0 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | >=5.0 |
+| ---- | ------- |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.0.0 |
 
 ## Modules
 
@@ -232,7 +232,7 @@ No modules.
 ## Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [aws_ssoadmin_account_assignment.assignment](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/ssoadmin_account_assignment) | resource |
 | [aws_ssoadmin_customer_managed_policy_attachment.customer_policy](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/ssoadmin_customer_managed_policy_attachment) | resource |
 | [aws_ssoadmin_managed_policy_attachment.managed_policy](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/ssoadmin_managed_policy_attachment) | resource |
@@ -250,14 +250,14 @@ No modules.
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_tags"></a> [tags](#input\_tags) | Specifies a map of tags to be applied to the resources created by the module. | `map(string)` | `{}` | no |
 | <a name="input_templates_path"></a> [templates\_path](#input\_templates\_path) | Specifies the path to the folder containing the permission set templates to be read by the module. | `string` | `"./templates"` | no |
 
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_assignments"></a> [assignments](#output\_assignments) | Permission Sets assignments |
 | <a name="output_permission_sets"></a> [permission\_sets](#output\_permission\_sets) | Permission Sets definitions |
 <!-- END_TF_DOCS -->
