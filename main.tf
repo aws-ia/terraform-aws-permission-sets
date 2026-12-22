@@ -8,6 +8,7 @@ resource "aws_ssoadmin_permission_set" "permission_set" {
   description      = each.value.Description
   instance_arn     = local.sso_instance_arn
   session_duration = try(each.value.SessionDuration, "PT1H")
+  relay_state      = try(each.value.RelayState, null)
   tags             = merge(var.tags, lookup(each.value, "Tags", {}))
 }
 
