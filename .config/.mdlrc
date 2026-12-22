@@ -1,4 +1,7 @@
-# Ignoring the following rules
+# Default markdown lint configuration for ABP v2 Terraform modules
+# Modules can override by placing a custom .config/.mdlrc in their repo
+#
+# Ignoring the following rules:
 # MD007 Unordered list indentation
 # MD013 Line length
 # MD029 Ordered list item prefix

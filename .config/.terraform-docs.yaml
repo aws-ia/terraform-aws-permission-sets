@@ -1,3 +1,6 @@
+# Default terraform-docs configuration for ABP v2 Terraform modules
+# Modules can override by placing a custom .config/.terraform-docs.yaml in their repo
+
 formatter: markdown
 header-from: .header.md
 settings:
