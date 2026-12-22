@@ -12,7 +12,7 @@ terraform {
   }
 
   provider_meta "aws" {
-    user_agent = ["AWS/1.0 aws-ia/permission-sets:0.1.0"]
+    user_agent = ["AWS/1.0 aws-ia/permission-sets:0.2.0"]
   }
 }
 
