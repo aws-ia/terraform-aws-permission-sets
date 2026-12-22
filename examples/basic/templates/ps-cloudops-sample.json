@@ -3,6 +3,7 @@
   "Comment": "Sample permission set for cloud operation team",
   "Description": "Cloud Operation team access in all accounts",
   "SessionDuration": "PT1H",
+  "RelayState": "https://console.aws.amazon.com/ec2/home?region=us-east-1",
   "ManagedPolicies": [
     "arn:aws:iam::aws:policy/AdministratorAccess"
   ],
